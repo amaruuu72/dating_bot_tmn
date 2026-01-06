@@ -563,7 +563,8 @@ async def cancel_edit(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 # === ЗАПУСК ===
 def main():
-    TOKEN = "7754479830:AAGW2yUIooWg6giAQlcgo2wvYb3-G-Wkuhk"
+    import os
+    TOKEN = os.getenv("TOKEN")
     application = Application.builder().token(TOKEN).build()
 
     load_data()
