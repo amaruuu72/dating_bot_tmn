@@ -1,0 +1,46 @@
+{
+  "6846296506": {
+    "name": "Амир",
+    "age": 17,
+    "gender": "Мужской",
+    "seeking_gender": "Мужской",
+    "description": "Интерпол мои друзья",
+    "seeking": "Общение",
+    "district": "КПД",
+    "photo_path": "profiles/6846296506.jpg",
+    "username": "amcharik"
+  },
+  "1330078723": {
+    "name": "tsh",
+    "age": 16,
+    "gender": "Мужской",
+    "seeking_gender": "Женский",
+    "description": "👤 Мой профиль",
+    "seeking": "Общение",
+    "district": "Другой",
+    "photo_path": "profiles/1330078723.jpg",
+    "username": "ddelaesh"
+  },
+  "6230674005": {
+    "name": "Амочка",
+    "age": 18,
+    "gender": "Мужской",
+    "seeking_gender": "Мужской",
+    "description": "Не указано",
+    "seeking": "Общение",
+    "district": "КПД",
+    "photo_path": "profiles/6230674005.jpg",
+    "username": "amawork"
+  },
+  "1204691714": {
+    "name": "Дарь",
+    "age": 17,
+    "gender": "Женский",
+    "seeking_gender": "Мужской",
+    "description": "Не указано",
+    "seeking": "Общение",
+    "district": "КПД",
+    "photo_path": "profiles/1204691714.jpg",
+    "username": null
+  }
+}
